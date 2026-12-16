@@ -1,0 +1,6 @@
+{
+  "name": "B3LR151 Lab",
+  "description": "Interactive circuit schematic, wiring explanation, BOM checklist, and step-by-step assembly workbench for building a USB-to-Bluetooth adapter with the B3LR151 module.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
